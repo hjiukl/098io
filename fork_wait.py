@@ -11,6 +11,7 @@ active threads survive in the child after a fork(); this is an error.
 """
 
 import os, sys, time, unittest
+
 import threading
 
 import test.support as support
